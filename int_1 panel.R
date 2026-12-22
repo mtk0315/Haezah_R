@@ -1,7 +1,7 @@
-f <- function(x) x^2
+f <- function(x) x^3
 
 a <- 0
-b <- 2
+b <- 3
 
 midpoint <- (b-a) * f((a+b)/2)
 
